@@ -1,0 +1,11 @@
+transformers==5.27.1
+datasets
+peft
+bitsandbytes
+accelerate
+rapidocr
+onnxruntime
+gradio
+matplotlib
+numpy
+pillow

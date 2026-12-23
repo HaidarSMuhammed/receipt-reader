@@ -1,0 +1,9 @@
+data/
+weights/
+__pycache__/
+.pytest_cache/
+*.safetensors
+results/full/review_images/
+results/**/*.jsonl
+results/full/images/*
+!results/full/images/test-20.jpg

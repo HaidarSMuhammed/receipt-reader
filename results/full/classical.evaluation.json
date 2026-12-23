@@ -1,0 +1,1868 @@
+[
+ {
+  "id": "test-0",
+  "output": "{\"items\":[{\"name\":\"901016 -TICKET CP\",\"count\":null,\"price\":\"60.000\"}],\"subtotal\":\"60.000\",\"tax\":\"5.455\",\"service\":null,\"discount\":\"-60.000\",\"total\":\"60.000\"}",
+  "conf": {
+   "subtotal": 0.96874,
+   "tax": 0.99774,
+   "service": 1.0,
+   "discount": 0.94148,
+   "total": 0.94461,
+   "items.0.name": 0.92872,
+   "items.0.count": 0.92872,
+   "items.0.price": 0.92872
+  },
+  "seconds": 0.9701106309999545
+ },
+ {
+  "id": "test-1",
+  "output": "{\"items\":[{\"name\":\"J.STB PROMO\",\"count\":null,\"price\":\"17500\"},{\"name\":\"Y.B.BAT\",\"count\":null,\"price\":\"46000\"},{\"name\":\"Y.BASO PROM\",\"count\":null,\"price\":\"27500\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"91000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99983,
+   "items.0.name": 0.96895,
+   "items.0.count": 0.96895,
+   "items.0.price": 0.96895,
+   "items.1.name": 0.99984,
+   "items.1.count": 0.99984,
+   "items.1.price": 0.99984,
+   "items.2.name": 0.96018,
+   "items.2.count": 0.96018,
+   "items.2.price": 0.96018
+  },
+  "seconds": 1.3255284659999802
+ },
+ {
+  "id": "test-2",
+  "output": "{\"items\":[{\"name\":\"IOSMINE MT (L)\",\"count\":null,\"price\":\"24.000\"},{\"name\":\"UCONUT JELLY (L）\",\"count\":null,\"price\":\"4,000\"}],\"subtotal\":\"28,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"28.000\"}",
+  "conf": {
+   "subtotal": 0.9306,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.97658,
+   "items.0.name": 0.88818,
+   "items.0.count": 0.88818,
+   "items.0.price": 0.88818,
+   "items.1.name": 0.9247,
+   "items.1.count": 0.9247,
+   "items.1.price": 0.9247
+  },
+  "seconds": 1.2807906209999942
+ },
+ {
+  "id": "test-3",
+  "output": "{\"items\":[{\"name\":\"ate\",\"count\":\"1\",\"price\":\"11,000\"}],\"subtotal\":\"11,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"11,000\"}",
+  "conf": {
+   "subtotal": 0.99979,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99978,
+   "items.0.name": 0.75692,
+   "items.0.count": 0.75692,
+   "items.0.price": 0.75692
+  },
+  "seconds": 1.2266594000000168
+ },
+ {
+  "id": "test-4",
+  "output": "{\"items\":[{\"name\":\"now ICE BLACKCOFFE\",\"count\":null,\"price\":\"82,000\"},{\"name\":\"elbe AVOCADD COFFEE\",\"count\":null,\"price\":\"61,000\"},{\"name\":\"CHIKEN KATSU FF\",\"count\":\"1\",\"price\":\"51,000\"},{\"name\":\"by SUB_TSTAL\",\"count\":null,\"price\":\"194,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"19,400\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.67918,
+   "items.0.name": 0.78441,
+   "items.0.count": 0.78441,
+   "items.0.price": 0.78441,
+   "items.1.name": 0.95453,
+   "items.1.count": 0.95453,
+   "items.1.price": 0.95453,
+   "items.2.name": 0.81089,
+   "items.2.count": 0.81089,
+   "items.2.price": 0.81089,
+   "items.3.name": 0.83382,
+   "items.3.count": 0.83382,
+   "items.3.price": 0.83382
+  },
+  "seconds": 1.6783671610000397
+ },
+ {
+  "id": "test-5",
+  "output": "{\"items\":[{\"name\":\"TRAD KY TOAST CARTE\",\"count\":null,\"price\":\"28.182\"}],\"subtotal\":\"28.182\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"31.000\"}",
+  "conf": {
+   "subtotal": 0.99994,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99996,
+   "items.0.name": 0.97465,
+   "items.0.count": 0.97465,
+   "items.0.price": 0.97465
+  },
+  "seconds": 2.370784855000011
+ },
+ {
+  "id": "test-6",
+  "output": "{\"items\":[{\"name\":\"EGG TART\",\"count\":\"1\",\"price\":\"13,000\"},{\"name\":\"CHOCO CUS ARD PASTRY\",\"count\":\"2\",\"price\":\"24,000\"},{\"name\":\"REDBEAN BREAD\",\"count\":null,\"price\":\"9,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"46,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99962,
+   "items.0.name": 0.99926,
+   "items.0.count": 0.99926,
+   "items.0.price": 0.99926,
+   "items.1.name": 0.96329,
+   "items.1.count": 0.96329,
+   "items.1.price": 0.96329,
+   "items.2.name": 0.99641,
+   "items.2.count": 0.99641,
+   "items.2.price": 0.99641
+  },
+  "seconds": 1.2929235409999933
+ },
+ {
+  "id": "test-7",
+  "output": "{\"items\":[{\"name\":\"ADD CHICKEN BOX\",\"count\":null,\"price\":\"909\"}],\"subtotal\":\"100,909\",\"tax\":\"10,091\",\"service\":null,\"discount\":null,\"total\":\"111,000\"}",
+  "conf": {
+   "subtotal": 0.99945,
+   "tax": 0.96932,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.97234,
+   "items.0.name": 0.99889,
+   "items.0.count": 0.99889,
+   "items.0.price": 0.99889
+  },
+  "seconds": 0.9315772369999991
+ },
+ {
+  "id": "test-8",
+  "output": "{\"items\":[{\"name\":\"[REG] BLACK SAKURA\",\"count\":\"1\",\"price\":\"45,455\"}],\"subtotal\":\"45,455\",\"tax\":\"4,545\",\"service\":null,\"discount\":null,\"total\":\"50,000\"}",
+  "conf": {
+   "subtotal": 0.99586,
+   "tax": 0.985,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99986,
+   "items.0.name": 0.97571,
+   "items.0.count": 0.97571,
+   "items.0.price": 0.97571
+  },
+  "seconds": 1.4937868299999764
+ },
+ {
+  "id": "test-9",
+  "output": "{\"items\":[{\"name\":\"Bumbu Kaldu Ayam 1\",\"count\":null,\"price\":\"36000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.99289,
+   "items.0.count": 0.99289,
+   "items.0.price": 0.99289
+  },
+  "seconds": 0.9098442989999853
+ },
+ {
+  "id": "test-10",
+  "output": "{\"items\":[{\"name\":\"x\",\"count\":null,\"price\":\"17,000\"}],\"subtotal\":\"17,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"17,000\"}",
+  "conf": {
+   "subtotal": 0.96555,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9975,
+   "items.0.name": 0.88698,
+   "items.0.count": 0.88698,
+   "items.0.price": 0.88698
+  },
+  "seconds": 0.9407291840000198
+ },
+ {
+  "id": "test-11",
+  "output": "{\"items\":[{\"name\":\"BANABERRY FRESH CREAM CAK\",\"count\":\"1\",\"price\":\"230,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"230,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99961,
+   "items.0.name": 0.98932,
+   "items.0.count": 0.98932,
+   "items.0.price": 0.98932
+  },
+  "seconds": 0.8624166559999935
+ },
+ {
+  "id": "test-12",
+  "output": "{\"items\":[{\"name\":\"0571-1854 BLUS WANITA\",\"count\":null,\"price\":\"120,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"120,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.97247,
+   "items.0.name": 0.93578,
+   "items.0.count": 0.93578,
+   "items.0.price": 0.93578
+  },
+  "seconds": 0.9415069760000279
+ },
+ {
+  "id": "test-13",
+  "output": "{\"items\":[],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0
+  },
+  "seconds": 1.2035797880000132
+ },
+ {
+  "id": "test-14",
+  "output": "{\"items\":[{\"name\":\"RedVelvet Cheese Slc\",\"count\":null,\"price\":\"38,000\"},{\"name\":\"Chicken Baked Rice\",\"count\":null,\"price\":\"55,000\"},{\"name\":\"Fish n Chips\",\"count\":\"1\",\"price\":\"65,000\"},{\"name\":\"Nushroom Soup\",\"count\":\"1\",\"price\":\"35,000\"},{\"name\":\"Chamonile\",\"count\":\"1\",\"price\":\"25,000\"},{\"name\":\"Iced Tea\",\"count\":\"1\",\"price\":\"20,000\"}],\"subtotal\":\"238,000\",\"tax\":\"585\",\"service\":\"17,850\",\"discount\":null,\"total\":\"2835\"}",
+  "conf": {
+   "subtotal": 0.99897,
+   "tax": 0.99761,
+   "service": 0.99893,
+   "discount": 1.0,
+   "total": 0.67794,
+   "items.0.name": 0.99824,
+   "items.0.count": 0.99824,
+   "items.0.price": 0.99824,
+   "items.1.name": 0.99894,
+   "items.1.count": 0.99894,
+   "items.1.price": 0.99894,
+   "items.2.name": 0.99676,
+   "items.2.count": 0.99676,
+   "items.2.price": 0.99676,
+   "items.3.name": 0.91156,
+   "items.3.count": 0.91156,
+   "items.3.price": 0.91156,
+   "items.4.name": 0.94838,
+   "items.4.count": 0.94838,
+   "items.4.price": 0.94838,
+   "items.5.name": 0.99141,
+   "items.5.count": 0.99141,
+   "items.5.price": 0.99141
+  },
+  "seconds": 2.5474778210000295
+ },
+ {
+  "id": "test-15",
+  "output": "{\"items\":[{\"name\":\"Lemon Tea (L)\",\"count\":null,\"price\":\"25.000\"},{\"name\":\"Caramel Small\",\"count\":null,\"price\":\"38.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"63.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99903,
+   "items.0.name": 0.94508,
+   "items.0.count": 0.94508,
+   "items.0.price": 0.94508,
+   "items.1.name": 0.9998,
+   "items.1.count": 0.9998,
+   "items.1.price": 0.9998
+  },
+  "seconds": 0.9206980629999748
+ },
+ {
+  "id": "test-16",
+  "output": "{\"items\":[{\"name\":\"[LG] BLACK SAKURA\",\"count\":\"1\",\"price\":\"59,091\"},{\"name\":\"VINERAL WATER (bundling) 5k\",\"count\":\"1\",\"price\":\"4,545\"}],\"subtotal\":\"63,636\",\"tax\":\"6,364\",\"service\":null,\"discount\":null,\"total\":\"70,000\"}",
+  "conf": {
+   "subtotal": 0.99907,
+   "tax": 0.95059,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9999,
+   "items.0.name": 0.98312,
+   "items.0.count": 0.98312,
+   "items.0.price": 0.98312,
+   "items.1.name": 0.98687,
+   "items.1.count": 0.98687,
+   "items.1.price": 0.98687
+  },
+  "seconds": 1.6555110319999926
+ },
+ {
+  "id": "test-17",
+  "output": "{\"items\":[{\"name\":\"Goblin's Mace\",\"count\":null,\"price\":\"25,000\"},{\"name\":\"Mozarella Hot\",\"count\":null,\"price\":\"38,000\"},{\"name\":\"Chili Pepper\",\"count\":null,\"price\":\"14,000\"},{\"name\":\"Cheese\",\"count\":null,\"price\":\"14,000\"}],\"subtotal\":\"91,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"Rp. 91,000\"}",
+  "conf": {
+   "subtotal": 0.99974,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.96316,
+   "items.0.name": 0.99941,
+   "items.0.count": 0.99941,
+   "items.0.price": 0.99941,
+   "items.1.name": 0.99932,
+   "items.1.count": 0.99932,
+   "items.1.price": 0.99932,
+   "items.2.name": 0.93886,
+   "items.2.count": 0.93886,
+   "items.2.price": 0.93886,
+   "items.3.name": 0.99653,
+   "items.3.count": 0.99653,
+   "items.3.price": 0.99653
+  },
+  "seconds": 1.6928018119999706
+ },
+ {
+  "id": "test-18",
+  "output": "{\"items\":[{\"name\":\"Propolis Cair\",\"count\":\"1\",\"price\":\"156000\"}],\"subtotal\":\"156000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.96255,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.99969,
+   "items.0.count": 0.99969,
+   "items.0.price": 0.99969
+  },
+  "seconds": 0.8755314190000263
+ },
+ {
+  "id": "test-19",
+  "output": "{\"items\":[{\"name\":\"AMBUSH DBL CHS\",\"count\":\"4\",\"price\":\"60000\"},{\"name\":\"AM9USH CHS BUR\",\"count\":\"10\",\"price\":\"100000\"},{\"name\":\"NET SALES\",\"count\":null,\"price\":\"160000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.99371,
+   "items.0.count": 0.99371,
+   "items.0.price": 0.99371,
+   "items.1.name": 0.95984,
+   "items.1.count": 0.95984,
+   "items.1.price": 0.95984,
+   "items.2.name": 0.99547,
+   "items.2.count": 0.99547,
+   "items.2.price": 0.99547
+  },
+  "seconds": 0.8601924099999678
+ },
+ {
+  "id": "test-20",
+  "output": "{\"items\":[{\"name\":\"Ca cnu ekekn\",\"count\":null,\"price\":\"500\"},{\"name\":\"reur cCcryY cerf\",\"count\":null,\"price\":\"69,500\"},{\"name\":\"phad thai\",\"count\":null,\"price\":\"64,500\"},{\"name\":\"Ated rtc ce\",\"count\":\"47\",\"price\":\"600\"}],\"subtotal\":null,\"tax\":null,\"service\":\"908\",\"discount\":null,\"total\":\"377\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 0.99861,
+   "discount": 1.0,
+   "total": 0.99998,
+   "items.0.name": 0.64505,
+   "items.0.count": 0.64505,
+   "items.0.price": 0.64505,
+   "items.1.name": 0.59039,
+   "items.1.count": 0.59039,
+   "items.1.price": 0.59039,
+   "items.2.name": 0.96846,
+   "items.2.count": 0.96846,
+   "items.2.price": 0.96846,
+   "items.3.name": 0.60709,
+   "items.3.count": 0.60709,
+   "items.3.price": 0.60709
+  },
+  "seconds": 1.4237758080000162
+ },
+ {
+  "id": "test-21",
+  "output": "{\"items\":[{\"name\":\"13.000 Rr\",\"count\":null,\"price\":\"3.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"RP38.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.91655,
+   "items.0.name": 0.9899,
+   "items.0.count": 0.9899,
+   "items.0.price": 0.9899
+  },
+  "seconds": 1.350769693000018
+ },
+ {
+  "id": "test-22",
+  "output": "{\"items\":[{\"name\":\"[MD] SOFT STEAMED CHEESEC\",\"count\":\"2\",\"price\":\"20,000\"},{\"name\":\"[MD] SOFT STEAMED CHOCOCA\",\"count\":\"2\",\"price\":\"20,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"40,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99689,
+   "items.0.name": 0.99287,
+   "items.0.count": 0.99287,
+   "items.0.price": 0.99287,
+   "items.1.name": 0.99562,
+   "items.1.count": 0.99562,
+   "items.1.price": 0.99562
+  },
+  "seconds": 1.284466660000021
+ },
+ {
+  "id": "test-23",
+  "output": "{\"items\":[{\"name\":\"TWIST DONUT\",\"count\":\"6\",\"price\":\"54,000\"},{\"name\":\"REDBEAN BREAD\",\"count\":null,\"price\":\"9,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"63,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99972,
+   "items.0.name": 0.99983,
+   "items.0.count": 0.99983,
+   "items.0.price": 0.99983,
+   "items.1.name": 0.99985,
+   "items.1.count": 0.99985,
+   "items.1.price": 0.99985
+  },
+  "seconds": 1.1959837140000218
+ },
+ {
+  "id": "test-24",
+  "output": "{\"items\":[{\"name\":\"Rp.56.0\",\"count\":\"00\",\"price\":\"Rp.56.000\"},{\"name\":\"Rp.62.0\",\"count\":\"00\",\"price\":\"Rp.62.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"Rp.118.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99897,
+   "items.0.name": 0.77979,
+   "items.0.count": 0.77979,
+   "items.0.price": 0.77979,
+   "items.1.name": 0.84874,
+   "items.1.count": 0.84874,
+   "items.1.price": 0.84874
+  },
+  "seconds": 1.152132186000017
+ },
+ {
+  "id": "test-25",
+  "output": "{\"items\":[{\"name\":\"TWIST STRAWBERRY DONUT\",\"count\":\"1\",\"price\":\"10,000\"},{\"name\":\"TLJ CROQUETTE\",\"count\":\"1\",\"price\":\"17,000\"},{\"name\":\"POTATO PEPPER BAGEL\",\"count\":\"1\",\"price\":\"16,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"43,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99974,
+   "items.0.name": 0.98954,
+   "items.0.count": 0.98954,
+   "items.0.price": 0.98954,
+   "items.1.name": 0.97376,
+   "items.1.count": 0.97376,
+   "items.1.price": 0.97376,
+   "items.2.name": 0.99973,
+   "items.2.count": 0.99973,
+   "items.2.price": 0.99973
+  },
+  "seconds": 1.3275594160000423
+ },
+ {
+  "id": "test-26",
+  "output": "{\"items\":[{\"name\":\"esar\",\"count\":null,\"price\":\"65.000\"},{\"name\":\"Fu Yung Hai\",\"count\":null,\"price\":\"65.000\"}],\"subtotal\":\"Rp 138.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"Rp 138.000\"}",
+  "conf": {
+   "subtotal": 0.99772,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99799,
+   "items.0.name": 0.99973,
+   "items.0.count": 0.99973,
+   "items.0.price": 0.99973,
+   "items.1.name": 0.99789,
+   "items.1.count": 0.99789,
+   "items.1.price": 0.99789
+  },
+  "seconds": 1.417880531000037
+ },
+ {
+  "id": "test-27",
+  "output": "{\"items\":[{\"name\":\"PKT AYAM\",\"count\":null,\"price\":\"33,000\"},{\"name\":\"GULAI OTAK\",\"count\":null,\"price\":\"23,000\"}],\"subtotal\":\"56,000\",\"tax\":\"5,600\",\"service\":null,\"discount\":null,\"total\":\"61,600\"}",
+  "conf": {
+   "subtotal": 0.99988,
+   "tax": 0.98319,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99993,
+   "items.0.name": 0.99983,
+   "items.0.count": 0.99983,
+   "items.0.price": 0.99983,
+   "items.1.name": 0.99976,
+   "items.1.count": 0.99976,
+   "items.1.price": 0.99976
+  },
+  "seconds": 1.2851272670000071
+ },
+ {
+  "id": "test-28",
+  "output": "{\"items\":[{\"name\":\"SAMGYOPSAL\",\"count\":\"2\",\"price\":\"194,000\"},{\"name\":\"SUL LUNG TANG\",\"count\":\"1\",\"price\":\"75,000\"},{\"name\":\"MAKOLI\",\"count\":\"1\",\"price\":\"100,000\"}],\"subtotal\":\"369,000\",\"tax\":null,\"service\":\"18,450\",\"discount\":null,\"total\":\"426,195\"}",
+  "conf": {
+   "subtotal": 0.99987,
+   "tax": 1.0,
+   "service": 0.99834,
+   "discount": 1.0,
+   "total": 0.99998,
+   "items.0.name": 0.99987,
+   "items.0.count": 0.99987,
+   "items.0.price": 0.99987,
+   "items.1.name": 0.99364,
+   "items.1.count": 0.99364,
+   "items.1.price": 0.99364,
+   "items.2.name": 0.98169,
+   "items.2.count": 0.98169,
+   "items.2.price": 0.98169
+  },
+  "seconds": 2.3188956699999608
+ },
+ {
+  "id": "test-29",
+  "output": "{\"items\":[{\"name\":\"COLD OCHA\",\"count\":\"1\",\"price\":\"10,909\"},{\"name\":\"BCA PROMO\",\"count\":\"1\",\"price\":\"54,455\"},{\"name\":\"SKEWERED SHUMAI\",\"count\":\"1\",\"price\":\"12,727\"},{\"name\":\"SKEWERED TOFU ROLL\",\"count\":\"1\",\"price\":\"12,727\"},{\"name\":\"EBI TEMPURA\",\"count\":\"1\",\"price\":\"13,636\"},{\"name\":\"KITSUNE UDON (KIDS)\",\"count\":\"1\",\"price\":\"28,182\"}],\"subtotal\":null,\"tax\":\"13,264\",\"service\":null,\"discount\":null,\"total\":\"132,636\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 0.99595,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99383,
+   "items.0.name": 0.97376,
+   "items.0.count": 0.97376,
+   "items.0.price": 0.97376,
+   "items.1.name": 0.99308,
+   "items.1.count": 0.99308,
+   "items.1.price": 0.99308,
+   "items.2.name": 0.99918,
+   "items.2.count": 0.99918,
+   "items.2.price": 0.99918,
+   "items.3.name": 0.99687,
+   "items.3.count": 0.99687,
+   "items.3.price": 0.99687,
+   "items.4.name": 0.98861,
+   "items.4.count": 0.98861,
+   "items.4.price": 0.98861,
+   "items.5.name": 0.99818,
+   "items.5.count": 0.99818,
+   "items.5.price": 0.99818
+  },
+  "seconds": 1.7908102769999914
+ },
+ {
+  "id": "test-30",
+  "output": "{\"items\":[{\"name\":\"Kupon\",\"count\":\"3\",\"price\":\"28,636\"},{\"name\":\"Su101aS\",\"count\":null,\"price\":\"28,636\"}],\"subtotal\":null,\"tax\":\"2,864\",\"service\":null,\"discount\":null,\"total\":\"350\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 0.92883,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.76516,
+   "items.0.name": 0.99953,
+   "items.0.count": 0.99953,
+   "items.0.price": 0.99953,
+   "items.1.name": 0.65136,
+   "items.1.count": 0.65136,
+   "items.1.price": 0.65136
+  },
+  "seconds": 1.2745996400000195
+ },
+ {
+  "id": "test-31",
+  "output": "{\"items\":[{\"name\":\"SALMON PESTO\",\"count\":null,\"price\":\"85,500\"},{\"name\":\"SALMON PESTO\",\"count\":null,\"price\":\"85,500\"}],\"subtotal\":\"85,500\",\"tax\":\"18,126\",\"service\":\"10,260\",\"discount\":\"-85,500\",\"total\":\"113.886\"}",
+  "conf": {
+   "subtotal": 0.99977,
+   "tax": 0.99887,
+   "service": 0.99585,
+   "discount": 0.98445,
+   "total": 0.92928,
+   "items.0.name": 0.99971,
+   "items.0.count": 0.99971,
+   "items.0.price": 0.99971,
+   "items.1.name": 0.99984,
+   "items.1.count": 0.99984,
+   "items.1.price": 0.99984
+  },
+  "seconds": 2.4070064239999738
+ },
+ {
+  "id": "test-32",
+  "output": "{\"items\":[{\"name\":\"THAI ICED GREEN TEA\",\"count\":null,\"price\":\"24.000\"}],\"subtotal\":\"24.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"24.000\"}",
+  "conf": {
+   "subtotal": 0.99814,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99957,
+   "items.0.name": 0.95298,
+   "items.0.count": 0.95298,
+   "items.0.price": 0.95298
+  },
+  "seconds": 2.2968917009999927
+ },
+ {
+  "id": "test-33",
+  "output": "{\"items\":[{\"name\":\"GRILLED BABY POTATO (R\",\"count\":null,\"price\":\"50,500\"},{\"name\":\"HOT TUNA\",\"count\":null,\"price\":\"67,000\"},{\"name\":\"HOT TUNA\",\"count\":null,\"price\":\"67,000\"}],\"subtotal\":\"117,500\",\"tax\":\"19,557\",\"service\":\"11,070\",\"discount\":\"-67,000\",\"total\":\"148,127\"}",
+  "conf": {
+   "subtotal": 0.99977,
+   "tax": 0.99936,
+   "service": 0.95467,
+   "discount": 0.99073,
+   "total": 0.99848,
+   "items.0.name": 0.99857,
+   "items.0.count": 0.99857,
+   "items.0.price": 0.99857,
+   "items.1.name": 0.99986,
+   "items.1.count": 0.99986,
+   "items.1.price": 0.99986,
+   "items.2.name": 0.99702,
+   "items.2.count": 0.99702,
+   "items.2.price": 0.99702
+  },
+  "seconds": 1.055336748000002
+ },
+ {
+  "id": "test-34",
+  "output": "{\"items\":[{\"name\":\"Ash Chick Sambal Matah\",\"count\":null,\"price\":\"75.000\"},{\"name\":\"Jamur Goreng\",\"count\":\"2\",\"price\":\"10.000\"}],\"subtotal\":\"85.000\",\"tax\":\"8.500\",\"service\":null,\"discount\":null,\"total\":\"93.500\"}",
+  "conf": {
+   "subtotal": 0.9888,
+   "tax": 0.93614,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.95069,
+   "items.0.name": 0.97972,
+   "items.0.count": 0.97972,
+   "items.0.price": 0.97972,
+   "items.1.name": 0.97176,
+   "items.1.count": 0.97176,
+   "items.1.price": 0.97176
+  },
+  "seconds": 1.3815973780000377
+ },
+ {
+  "id": "test-35",
+  "output": "{\"items\":[{\"name\":\"TWIST DONUT\",\"count\":\"2\",\"price\":\"18,000\"},{\"name\":\"BANANA DONUT\",\"count\":\"1\",\"price\":\"11,000\"},{\"name\":\"CREAMCHEESE BREAD\",\"count\":\"1\",\"price\":\"13,000\"},{\"name\":\"FRANKFRUT SAUSAGE ROLL\",\"count\":\"1\",\"price\":\"12,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"5,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99832,
+   "items.0.name": 0.99987,
+   "items.0.count": 0.99987,
+   "items.0.price": 0.99987,
+   "items.1.name": 0.98248,
+   "items.1.count": 0.98248,
+   "items.1.price": 0.98248,
+   "items.2.name": 0.98256,
+   "items.2.count": 0.98256,
+   "items.2.price": 0.98256,
+   "items.3.name": 0.98973,
+   "items.3.count": 0.98973,
+   "items.3.price": 0.98973
+  },
+  "seconds": 1.308143341999994
+ },
+ {
+  "id": "test-36",
+  "output": "{\"items\":[{\"name\":\"XOXL Crispy Chicken\",\"count\":null,\"price\":\"40.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.9745,
+   "items.0.count": 0.9745,
+   "items.0.price": 0.9745
+  },
+  "seconds": 2.5660138449999863
+ },
+ {
+  "id": "test-37",
+  "output": "{\"items\":[{\"name\":\"Popcorn Salt (S)\",\"count\":null,\"price\":\"20.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"20.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99968,
+   "items.0.name": 0.99485,
+   "items.0.count": 0.99485,
+   "items.0.price": 0.99485
+  },
+  "seconds": 0.8741230680000172
+ },
+ {
+  "id": "test-38",
+  "output": "{\"items\":[{\"name\":\"XLB Org Park 10x\",\"count\":\"1\",\"price\":\"78,000\"},{\"name\":\"Sicito Babi\",\"count\":null,\"price\":\"65,000\"},{\"name\":\"Hotplate Tahu\",\"count\":null,\"price\":\"58,000\"},{\"name\":\"DF Fish Fillet Garlc\",\"count\":null,\"price\":\"108,000\"},{\"name\":\"LM Pork Belly\",\"count\":null,\"price\":\"88,000\"},{\"name\":\"Siew Mai\",\"count\":null,\"price\":\"38,800\"},{\"name\":\"Kwan Yin Cup\",\"count\":null,\"price\":\"50,000\"},{\"name\":\"Herbal Jelly\",\"count\":\"1\",\"price\":\"38,000\"},{\"name\":\"Onde-Onde\",\"count\":\"1\",\"price\":\"38,000\"}],\"subtotal\":null,\"tax\":\"60,394\",\"service\":\"42,135\",\"discount\":null,\"total\":\"664,329\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 0.99817,
+   "service": 0.99695,
+   "discount": 1.0,
+   "total": 0.87161,
+   "items.0.name": 0.96785,
+   "items.0.count": 0.96785,
+   "items.0.price": 0.96785,
+   "items.1.name": 0.98397,
+   "items.1.count": 0.98397,
+   "items.1.price": 0.98397,
+   "items.2.name": 0.99838,
+   "items.2.count": 0.99838,
+   "items.2.price": 0.99838,
+   "items.3.name": 0.99092,
+   "items.3.count": 0.99092,
+   "items.3.price": 0.99092,
+   "items.4.name": 0.99864,
+   "items.4.count": 0.99864,
+   "items.4.price": 0.99864,
+   "items.5.name": 0.94662,
+   "items.5.count": 0.94662,
+   "items.5.price": 0.94662,
+   "items.6.name": 0.95951,
+   "items.6.count": 0.95951,
+   "items.6.price": 0.95951,
+   "items.7.name": 0.99883,
+   "items.7.count": 0.99883,
+   "items.7.price": 0.99883,
+   "items.8.name": 0.98682,
+   "items.8.count": 0.98682,
+   "items.8.price": 0.98682
+  },
+  "seconds": 2.613687692000042
+ },
+ {
+  "id": "test-39",
+  "output": "{\"items\":[{\"name\":\"PCS 243,0\",\"count\":\"8\",\"price\":\"001,944,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":\"1,555,200\",\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 0.93927,
+   "total": 1.0,
+   "items.0.name": 0.9537,
+   "items.0.count": 0.9537,
+   "items.0.price": 0.9537
+  },
+  "seconds": 1.374134525000045
+ },
+ {
+  "id": "test-40",
+  "output": "{\"items\":[{\"name\":\"Shack Lestari All\",\"count\":null,\"price\":\"54,000\"},{\"name\":\"mer,Daging,abon,keju,cokelat,dll\",\"count\":null,\"price\":\"14,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"68,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9643,
+   "items.0.name": 0.93865,
+   "items.0.count": 0.93865,
+   "items.0.price": 0.93865,
+   "items.1.name": 0.97195,
+   "items.1.count": 0.97195,
+   "items.1.price": 0.97195
+  },
+  "seconds": 1.4306287370000064
+ },
+ {
+  "id": "test-41",
+  "output": "{\"items\":[],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0
+  },
+  "seconds": 1.3602408890000106
+ },
+ {
+  "id": "test-42",
+  "output": "{\"items\":[{\"name\":\"Chicken HCC, 1Pcs\",\"count\":null,\"price\":\"15.000\"}],\"subtotal\":\"15,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.99803,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.98724,
+   "items.0.count": 0.98724,
+   "items.0.price": 0.98724
+  },
+  "seconds": 2.2428875630000107
+ },
+ {
+  "id": "test-43",
+  "output": "{\"items\":[],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0
+  },
+  "seconds": 2.5036473929999943
+ },
+ {
+  "id": "test-44",
+  "output": "{\"items\":[{\"name\":\"Combo\",\"count\":\"1\",\"price\":\"30.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"30.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99751,
+   "items.0.name": 0.96325,
+   "items.0.count": 0.96325,
+   "items.0.price": 0.96325
+  },
+  "seconds": 1.1651393270000199
+ },
+ {
+  "id": "test-45",
+  "output": "{\"items\":[{\"name\":\"Lemon Tea (L).\",\"count\":null,\"price\":\"28.000\"},{\"name\":\"Mike & Ike Original\",\"count\":null,\"price\":\"28.000\"},{\"name\":\"Mike & Berry\",\"count\":null,\"price\":\"7.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"88.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99889,
+   "items.0.name": 0.97589,
+   "items.0.count": 0.97589,
+   "items.0.price": 0.97589,
+   "items.1.name": 0.99633,
+   "items.1.count": 0.99633,
+   "items.1.price": 0.99633,
+   "items.2.name": 0.9877,
+   "items.2.count": 0.9877,
+   "items.2.price": 0.9877
+  },
+  "seconds": 1.3059444159999885
+ },
+ {
+  "id": "test-46",
+  "output": "{\"items\":[{\"name\":\"S-Bubble Milk Tea @\",\"count\":\"1\",\"price\":\"20,000\"},{\"name\":\"S-Caramel Milk Tea @\",\"count\":\"1\",\"price\":\"20,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"40,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99974,
+   "items.0.name": 0.98957,
+   "items.0.count": 0.98957,
+   "items.0.price": 0.98957,
+   "items.1.name": 0.99607,
+   "items.1.count": 0.99607,
+   "items.1.price": 0.99607
+  },
+  "seconds": 1.2990245159999745
+ },
+ {
+  "id": "test-47",
+  "output": "{\"items\":[{\"name\":\"COPIA 1 /GB\",\"count\":\"1\",\"price\":\"45,000.00\"},{\"name\":\"COPIA 1 /GB\",\"count\":null,\"price\":\"18,000.00\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"63,000.00\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99987,
+   "items.0.name": 0.94798,
+   "items.0.count": 0.94798,
+   "items.0.price": 0.94798,
+   "items.1.name": 0.95857,
+   "items.1.count": 0.95857,
+   "items.1.price": 0.95857
+  },
+  "seconds": 1.5105981830000133
+ },
+ {
+  "id": "test-48",
+  "output": "{\"items\":[{\"name\":\"S-Hazelnut KOI Cafe @\",\"count\":\"1\",\"price\":\"25,000\"}],\"subtotal\":\"22,728\",\"tax\":\"2,272\",\"service\":null,\"discount\":null,\"total\":\"25,000\"}",
+  "conf": {
+   "subtotal": 0.999,
+   "tax": 0.98675,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9997,
+   "items.0.name": 0.99316,
+   "items.0.count": 0.99316,
+   "items.0.price": 0.99316
+  },
+  "seconds": 1.3113241980000225
+ },
+ {
+  "id": "test-49",
+  "output": "{\"items\":[{\"name\":\"Ptgs Eggtart\",\"count\":\"1\",\"price\":\"12,000\"},{\"name\":\"Choco Melt\",\"count\":\"1\",\"price\":\"11,000\"}],\"subtotal\":\"23,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.99901,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.98437,
+   "items.0.count": 0.98437,
+   "items.0.price": 0.98437,
+   "items.1.name": 0.97981,
+   "items.1.count": 0.97981,
+   "items.1.price": 0.97981
+  },
+  "seconds": 0.991862282999989
+ },
+ {
+  "id": "test-50",
+  "output": "{\"items\":[{\"name\":\"i Spcfrice Cauburry\",\"count\":null,\"price\":\"17,727\"},{\"name\":\"SuiTuiai\",\"count\":null,\"price\":\"17,727\"},{\"name\":\"Fbi\",\"count\":null,\"price\":\"1,773\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"19,500\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.96654,
+   "items.0.name": 0.92904,
+   "items.0.count": 0.92904,
+   "items.0.price": 0.92904,
+   "items.1.name": 0.88322,
+   "items.1.count": 0.88322,
+   "items.1.price": 0.88322,
+   "items.2.name": 0.81679,
+   "items.2.count": 0.81679,
+   "items.2.price": 0.81679
+  },
+  "seconds": 1.3359953890000043
+ },
+ {
+  "id": "test-51",
+  "output": "{\"items\":[{\"name\":\"(TA) NASI RG TERI\",\"count\":\"4\",\"price\":\"165,460\"},{\"name\":\"(TA) BIHUN GORENG\",\"count\":\"1\",\"price\":\"40,456\"},{\"name\":\"(TA) KWETIAW SEAFOOD\",\"count\":\"1\",\"price\":\"42.274\"},{\"name\":\"(TA) NASI GORENG\",\"count\":\"2\",\"price\":\"55,456\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"334,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99991,
+   "items.0.name": 0.96686,
+   "items.0.count": 0.96686,
+   "items.0.price": 0.96686,
+   "items.1.name": 0.97684,
+   "items.1.count": 0.97684,
+   "items.1.price": 0.97684,
+   "items.2.name": 0.97136,
+   "items.2.count": 0.97136,
+   "items.2.price": 0.97136,
+   "items.3.name": 0.99402,
+   "items.3.count": 0.99402,
+   "items.3.price": 0.99402
+  },
+  "seconds": 1.5546620460000327
+ },
+ {
+  "id": "test-52",
+  "output": "{\"items\":[{\"name\":\"THAI ICED TEA\",\"count\":null,\"price\":\"20.000\"},{\"name\":\"THAI ICED TEA\",\"count\":\"1\",\"price\":\"20.000\"}],\"subtotal\":\"40.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"40.000\"}",
+  "conf": {
+   "subtotal": 0.99985,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.96091,
+   "items.0.name": 0.99952,
+   "items.0.count": 0.99952,
+   "items.0.price": 0.99952,
+   "items.1.name": 0.97977,
+   "items.1.count": 0.97977,
+   "items.1.price": 0.97977
+  },
+  "seconds": 1.3270900329999904
+ },
+ {
+  "id": "test-53",
+  "output": "{\"items\":[{\"name\":\"Pecel Komplit + Nasi\",\"count\":\"1\",\"price\":\"42.000\"},{\"name\":\"SOTO KUDUS\",\"count\":\"1\",\"price\":\"47.000\"},{\"name\":\"Mineral Water\",\"count\":\"2\",\"price\":\"18.000\"}],\"subtotal\":\"107.000\",\"tax\":\"11.235\",\"service\":null,\"discount\":null,\"total\":\"123.585\"}",
+  "conf": {
+   "subtotal": 0.9786,
+   "tax": 0.93649,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.95352,
+   "items.0.name": 0.97461,
+   "items.0.count": 0.97461,
+   "items.0.price": 0.97461,
+   "items.1.name": 0.96052,
+   "items.1.count": 0.96052,
+   "items.1.price": 0.96052,
+   "items.2.name": 0.96595,
+   "items.2.count": 0.96595,
+   "items.2.price": 0.96595
+  },
+  "seconds": 1.5517776079999521
+ },
+ {
+  "id": "test-54",
+  "output": "{\"items\":[{\"name\":\"KACANG MERAH\",\"count\":null,\"price\":\"10,000\"}],\"subtotal\":\"10,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"10,000\"}",
+  "conf": {
+   "subtotal": 0.97335,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99958,
+   "items.0.name": 0.99959,
+   "items.0.count": 0.99959,
+   "items.0.price": 0.99959
+  },
+  "seconds": 1.1888485129999822
+ },
+ {
+  "id": "test-55",
+  "output": "{\"items\":[{\"name\":\"APPLE CINNAMON PASTRY\",\"count\":\"1\",\"price\":\"22,000\"},{\"name\":\"ROYAL CHEESE TART\",\"count\":\"2\",\"price\":\"32,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"54,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.90279,
+   "items.0.name": 0.98084,
+   "items.0.count": 0.98084,
+   "items.0.price": 0.98084,
+   "items.1.name": 0.97332,
+   "items.1.count": 0.97332,
+   "items.1.price": 0.97332
+  },
+  "seconds": 1.1292109679999953
+ },
+ {
+  "id": "test-56",
+  "output": "{\"items\":[{\"name\":\"AIR MINERAL .\",\"count\":null,\"price\":\"8.181\"}],\"subtotal\":\"8,181\",\"tax\":\"818\",\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.87832,
+   "tax": 0.89612,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.93142,
+   "items.0.count": 0.93142,
+   "items.0.price": 0.93142
+  },
+  "seconds": 2.089221325999972
+ },
+ {
+  "id": "test-57",
+  "output": "{\"items\":[{\"name\":\"ICED TT .\",\"count\":null,\"price\":\"20.000\"},{\"name\":\"ICED GT\",\"count\":null,\"price\":\"2200\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.91596,
+   "items.0.count": 0.91596,
+   "items.0.price": 0.91596,
+   "items.1.name": 0.9746,
+   "items.1.count": 0.9746,
+   "items.1.price": 0.9746
+  },
+  "seconds": 0.8887255189999905
+ },
+ {
+  "id": "test-58",
+  "output": "{\"items\":[{\"name\":\"PHO BO TAI\",\"count\":null,\"price\":\"55,000\"}],\"subtotal\":\"55,000\",\"tax\":\"5,500\",\"service\":null,\"discount\":null,\"total\":\"60,500\"}",
+  "conf": {
+   "subtotal": 0.98839,
+   "tax": 0.99977,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.95866,
+   "items.0.name": 0.98513,
+   "items.0.count": 0.98513,
+   "items.0.price": 0.98513
+  },
+  "seconds": 2.290459381000005
+ },
+ {
+  "id": "test-59",
+  "output": "{\"items\":[{\"name\":\"5.Tea\",\"count\":null,\"price\":\"30,000\"},{\"name\":\"Kepiting 7-8.4ons -.Chilly b.7\",\"count\":\"1\",\"price\":\"297,490\"},{\"name\":\"Udang Telur Asin - Regular\",\"count\":\"1\",\"price\":\"4750\"},{\"name\":\"Kailan 2 Rasa\",\"count\":\"1\",\"price\":\"050200\"},{\"name\":\"Mantau- 2 pcs .\",\"count\":\"1\",\"price\":\"25,000\"},{\"name\":\"Nasi Putih\",\"count\":\"7\",\"price\":\"42,000\"},{\"name\":\"Mantau.-:3 pcs\",\"count\":\"1\",\"price\":\"37,500\"},{\"name\":\"Tet0tqng\",\"count\":null,\"price\":\"618,490\"},{\"name\":\"Tak\",\"count\":null,\"price\":\"61,849\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"680,500\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99743,
+   "items.0.name": 0.99518,
+   "items.0.count": 0.99518,
+   "items.0.price": 0.99518,
+   "items.1.name": 0.96621,
+   "items.1.count": 0.96621,
+   "items.1.price": 0.96621,
+   "items.2.name": 0.72077,
+   "items.2.count": 0.72077,
+   "items.2.price": 0.72077,
+   "items.3.name": 0.78546,
+   "items.3.count": 0.78546,
+   "items.3.price": 0.78546,
+   "items.4.name": 0.91618,
+   "items.4.count": 0.91618,
+   "items.4.price": 0.91618,
+   "items.5.name": 0.99869,
+   "items.5.count": 0.99869,
+   "items.5.price": 0.99869,
+   "items.6.name": 0.96689,
+   "items.6.count": 0.96689,
+   "items.6.price": 0.96689,
+   "items.7.name": 0.77383,
+   "items.7.count": 0.77383,
+   "items.7.price": 0.77383,
+   "items.8.name": 0.8648,
+   "items.8.count": 0.8648,
+   "items.8.price": 0.8648
+  },
+  "seconds": 4.326797124000052
+ },
+ {
+  "id": "test-60",
+  "output": "{\"items\":[{\"name\":\"rsi)\",\"count\":\"1\",\"price\":\"1.250\"}],\"subtotal\":\"26.250\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"26.250\"}",
+  "conf": {
+   "subtotal": 0.99641,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99991,
+   "items.0.name": 0.98694,
+   "items.0.count": 0.98694,
+   "items.0.price": 0.98694
+  },
+  "seconds": 1.3913815440000121
+ },
+ {
+  "id": "test-61",
+  "output": "{\"items\":[{\"name\":\"TALAM UNGU\",\"count\":null,\"price\":\"6,500\"}],\"subtotal\":\"24,500\",\"tax\":null,\"service\":null,\"discount\":\"-40.000\",\"total\":\"24,500\"}",
+  "conf": {
+   "subtotal": 0.9998,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 0.96916,
+   "total": 0.99683,
+   "items.0.name": 0.9827,
+   "items.0.count": 0.9827,
+   "items.0.price": 0.9827
+  },
+  "seconds": 1.6603210860000104
+ },
+ {
+  "id": "test-62",
+  "output": "{\"items\":[{\"name\":\"XXI Java Tea (M)\",\"count\":null,\"price\":\"18.000\"},{\"name\":\"Combo\",\"count\":\"2\",\"price\":\"30.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"48.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.95165,
+   "items.0.name": 0.99424,
+   "items.0.count": 0.99424,
+   "items.0.price": 0.99424,
+   "items.1.name": 0.99869,
+   "items.1.count": 0.99869,
+   "items.1.price": 0.99869
+  },
+  "seconds": 1.2276123530000405
+ },
+ {
+  "id": "test-63",
+  "output": "{\"items\":[{\"name\":\"Kopi Susu Kampung.\",\"count\":\"1\",\"price\":\"19.000\"},{\"name\":\"Kopi Susu Kampung.\",\"count\":\"2\",\"price\":\"38.000\"}],\"subtotal\":\"57.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"57.000\"}",
+  "conf": {
+   "subtotal": 0.99875,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99927,
+   "items.0.name": 0.97296,
+   "items.0.count": 0.97296,
+   "items.0.price": 0.97296,
+   "items.1.name": 0.9784,
+   "items.1.count": 0.9784,
+   "items.1.price": 0.9784
+  },
+  "seconds": 1.4357283850000044
+ },
+ {
+  "id": "test-64",
+  "output": "{\"items\":[{\"name\":\"SINGLE SCOOP\",\"count\":null,\"price\":\"16.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"16.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99864,
+   "items.0.name": 0.99743,
+   "items.0.count": 0.99743,
+   "items.0.price": 0.99743
+  },
+  "seconds": 1.9909604489999992
+ },
+ {
+  "id": "test-65",
+  "output": "{\"items\":[{\"name\":\"ubur Polos + Telur\",\"count\":null,\"price\":\"13.000\"}],\"subtotal\":\"13.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.95722,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.97754,
+   "items.0.count": 0.97754,
+   "items.0.price": 0.97754
+  },
+  "seconds": 1.8824268630000347
+ },
+ {
+  "id": "test-66",
+  "output": "{\"items\":[{\"name\":\"PIYNO MOTLIA\",\"count\":null,\"price\":\"36,364\"}],\"subtotal\":\"36,364\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"40,000\"}",
+  "conf": {
+   "subtotal": 0.93922,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99829,
+   "items.0.name": 0.605,
+   "items.0.count": 0.605,
+   "items.0.price": 0.605
+  },
+  "seconds": 1.3135723519999942
+ },
+ {
+  "id": "test-67",
+  "output": "{\"items\":[{\"name\":\"2005-CHEESE JOHN\",\"count\":\"00\",\"price\":\"9.500,00\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"9.500,00\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.98938,
+   "items.0.name": 0.94595,
+   "items.0.count": 0.94595,
+   "items.0.price": 0.94595
+  },
+  "seconds": 0.9559850530000062
+ },
+ {
+  "id": "test-68",
+  "output": "{\"items\":[{\"name\":\"ICED TT .\",\"count\":null,\"price\":\"20,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"20.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.95514,
+   "items.0.name": 0.92208,
+   "items.0.count": 0.92208,
+   "items.0.price": 0.92208
+  },
+  "seconds": 0.8674324600000318
+ },
+ {
+  "id": "test-69",
+  "output": "{\"items\":[{\"name\":\"[MD] SOFT MORNING ROLL\",\"count\":null,\"price\":\"18,000\"},{\"name\":\"REAL HONEY PANCAKE BREAD\",\"count\":\"2\",\"price\":\"20,000\"},{\"name\":\"CUSTARD BRIOCHE\",\"count\":\"4\",\"price\":\"36,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"74,000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99987,
+   "items.0.name": 0.99763,
+   "items.0.count": 0.99763,
+   "items.0.price": 0.99763,
+   "items.1.name": 0.99952,
+   "items.1.count": 0.99952,
+   "items.1.price": 0.99952,
+   "items.2.name": 0.99974,
+   "items.2.count": 0.99974,
+   "items.2.price": 0.99974
+  },
+  "seconds": 2.481975009999985
+ },
+ {
+  "id": "test-70",
+  "output": "{\"items\":[{\"name\":\"NJ UDANG RE\",\"count\":null,\"price\":\"432,000\"},{\"name\":\"AYM GR JUN NJAN\",\"count\":\"1\",\"price\":\"108,000\"},{\"name\":\"SAPO TH SEAFOOD\",\"count\":\"1\",\"price\":\"172,000\"},{\"name\":\"POCAI 3\",\"count\":\"2\",\"price\":\"222,000\"},{\"name\":\"GURAME FILLET M\",\"count\":null,\"price\":\"163,000\"},{\"name\":\"BIHUN GORENG JJ\",\"count\":\"1\",\"price\":\"116,000\"},{\"name\":\"ICED TEA\",\"count\":\"5\",\"price\":\"60,000\"},{\"name\":\"NASI PUTIH\",\"count\":\"7\",\"price\":\"70,000\"},{\"name\":\"FOOD\",\"count\":null,\"price\":\"1,213,000\"},{\"name\":\"BEVERAGES\",\"count\":null,\"price\":\"60,000\"},{\"name\":\"OTHERS\",\"count\":null,\"price\":\"70,000\"}],\"subtotal\":\"1,343,000\",\"tax\":\"142,358\",\"service\":\"80,580\",\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.99977,
+   "tax": 0.91874,
+   "service": 0.99824,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.77381,
+   "items.0.count": 0.77381,
+   "items.0.price": 0.77381,
+   "items.1.name": 0.99101,
+   "items.1.count": 0.99101,
+   "items.1.price": 0.99101,
+   "items.2.name": 0.96651,
+   "items.2.count": 0.96651,
+   "items.2.price": 0.96651,
+   "items.3.name": 0.94588,
+   "items.3.count": 0.94588,
+   "items.3.price": 0.94588,
+   "items.4.name": 0.96859,
+   "items.4.count": 0.96859,
+   "items.4.price": 0.96859,
+   "items.5.name": 0.99702,
+   "items.5.count": 0.99702,
+   "items.5.price": 0.99702,
+   "items.6.name": 0.94089,
+   "items.6.count": 0.94089,
+   "items.6.price": 0.94089,
+   "items.7.name": 0.98858,
+   "items.7.count": 0.98858,
+   "items.7.price": 0.98858,
+   "items.8.name": 0.99959,
+   "items.8.count": 0.99959,
+   "items.8.price": 0.99959,
+   "items.9.name": 0.99989,
+   "items.9.count": 0.99989,
+   "items.9.price": 0.99989,
+   "items.10.name": 0.99988,
+   "items.10.count": 0.99988,
+   "items.10.price": 0.99988
+  },
+  "seconds": 2.823784002000025
+ },
+ {
+  "id": "test-71",
+  "output": "{\"items\":[{\"name\":\"Cuka Apel Tetes 1\",\"count\":null,\"price\":\"000800\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.71986,
+   "items.0.count": 0.71986,
+   "items.0.price": 0.71986
+  },
+  "seconds": 0.9070349230000261
+ },
+ {
+  "id": "test-72",
+  "output": "{\"items\":[{\"name\":\"Choco Devil\",\"count\":null,\"price\":\"15,909\"}],\"subtotal\":\"15,909\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"17,500\"}",
+  "conf": {
+   "subtotal": 0.99965,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99152,
+   "items.0.name": 0.99656,
+   "items.0.count": 0.99656,
+   "items.0.price": 0.99656
+  },
+  "seconds": 1.4307080379999775
+ },
+ {
+  "id": "test-73",
+  "output": "{\"items\":[{\"name\":\"22.000 IX\",\"count\":null,\"price\":\"22.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"22.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99988,
+   "items.0.name": 0.95451,
+   "items.0.count": 0.95451,
+   "items.0.price": 0.95451
+  },
+  "seconds": 1.451249166000025
+ },
+ {
+  "id": "test-74",
+  "output": "{\"items\":[{\"name\":\"BLACKCURRANT\",\"count\":\"1\",\"price\":\"32,000\"},{\"name\":\"SPRITE\",\"count\":\"1\",\"price\":\"32,000\"},{\"name\":\"** BEVERAGE\",\"count\":null,\"price\":\"64,000\"},{\"name\":\"GRILLED CALAMARI\",\"count\":\"1\",\"price\":\"85,000\"},{\"name\":\"DINE FOR 2\",\"count\":\"1\",\"price\":\"129,000\"},{\"name\":\"** FOOD\",\"count\":null,\"price\":\"214,000\"}],\"subtotal\":\"278,000\",\"tax\":\"30,024\",\"service\":\"22,240\",\"discount\":null,\"total\":\"330.264\"}",
+  "conf": {
+   "subtotal": 0.99987,
+   "tax": 0.99948,
+   "service": 0.99965,
+   "discount": 1.0,
+   "total": 0.9703,
+   "items.0.name": 0.9961,
+   "items.0.count": 0.9961,
+   "items.0.price": 0.9961,
+   "items.1.name": 0.9736,
+   "items.1.count": 0.9736,
+   "items.1.price": 0.9736,
+   "items.2.name": 0.99036,
+   "items.2.count": 0.99036,
+   "items.2.price": 0.99036,
+   "items.3.name": 0.99296,
+   "items.3.count": 0.99296,
+   "items.3.price": 0.99296,
+   "items.4.name": 0.99502,
+   "items.4.count": 0.99502,
+   "items.4.price": 0.99502,
+   "items.5.name": 0.9986,
+   "items.5.count": 0.9986,
+   "items.5.price": 0.9986
+  },
+  "seconds": 2.596163634999982
+ },
+ {
+  "id": "test-75",
+  "output": "{\"items\":[{\"name\":\"CHOCO PUFF\",\"count\":\"1\",\"price\":\"29,091\"},{\"name\":\"CREAMY BEEF CLS FTC\",\"count\":\"1\",\"price\":\"42,727\"},{\"name\":\"NEW ORIENTAL CHK RICE\",\"count\":\"1\",\"price\":\"34,545\"},{\"name\":\"LIPTON PITCHER\",\"count\":\"1\",\"price\":\"54,545\"},{\"name\":\"SC/P SUPER SUPREME\",\"count\":\"1\",\"price\":\"47,273\"},{\"name\":\"CB/P BLACK PEPP BEEF\",\"count\":\"1\",\"price\":\"48,182\"}],\"subtotal\":\"256,363\",\"tax\":\"25,637\",\"service\":null,\"discount\":null,\"total\":\"282,000\"}",
+  "conf": {
+   "subtotal": 0.99643,
+   "tax": 0.98387,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99945,
+   "items.0.name": 0.99237,
+   "items.0.count": 0.99237,
+   "items.0.price": 0.99237,
+   "items.1.name": 0.98432,
+   "items.1.count": 0.98432,
+   "items.1.price": 0.98432,
+   "items.2.name": 0.99171,
+   "items.2.count": 0.99171,
+   "items.2.price": 0.99171,
+   "items.3.name": 0.98685,
+   "items.3.count": 0.98685,
+   "items.3.price": 0.98685,
+   "items.4.name": 0.99849,
+   "items.4.count": 0.99849,
+   "items.4.price": 0.99849,
+   "items.5.name": 0.98767,
+   "items.5.count": 0.98767,
+   "items.5.price": 0.98767
+  },
+  "seconds": 1.1454621679999946
+ },
+ {
+  "id": "test-76",
+  "output": "{\"items\":[{\"name\":\"BASO TAHU *\",\"count\":null,\"price\":\"46000\"},{\"name\":\"NASI PUTIH *\",\"count\":null,\"price\":\"6000\"},{\"name\":\"BASO TAHU *\",\"count\":null,\"price\":\"46000\"},{\"name\":\"NASI PUTIH *\",\"count\":null,\"price\":\"12000\"},{\"name\":\"ASH\",\"count\":null,\"price\":\"110000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.96729,
+   "items.0.count": 0.96729,
+   "items.0.price": 0.96729,
+   "items.1.name": 0.99275,
+   "items.1.count": 0.99275,
+   "items.1.price": 0.99275,
+   "items.2.name": 0.95403,
+   "items.2.count": 0.95403,
+   "items.2.price": 0.95403,
+   "items.3.name": 0.99188,
+   "items.3.count": 0.99188,
+   "items.3.price": 0.99188,
+   "items.4.name": 0.93743,
+   "items.4.count": 0.93743,
+   "items.4.price": 0.93743
+  },
+  "seconds": 1.3152462870000363
+ },
+ {
+  "id": "test-77",
+  "output": "{\"items\":[{\"name\":\"TRIPPLE CHEESE\",\"count\":\"1\",\"price\":\"17,000\"}],\"subtotal\":\"17,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"17,000\"}",
+  "conf": {
+   "subtotal": 0.96409,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99801,
+   "items.0.name": 0.90836,
+   "items.0.count": 0.90836,
+   "items.0.price": 0.90836
+  },
+  "seconds": 2.471128641000064
+ },
+ {
+  "id": "test-78",
+  "output": "{\"items\":[{\"name\":\"Lemon Tea (L)\",\"count\":null,\"price\":\"25.000\"},{\"name\":\"Extra Jelly Lychee\",\"count\":null,\"price\":\"5.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"30.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99908,
+   "items.0.name": 0.98951,
+   "items.0.count": 0.98951,
+   "items.0.price": 0.98951,
+   "items.1.name": 0.98282,
+   "items.1.count": 0.98282,
+   "items.1.price": 0.98282
+  },
+  "seconds": 2.4415983600000573
+ },
+ {
+  "id": "test-79",
+  "output": "{\"items\":[{\"name\":\"1001-Choco Bun\",\"count\":\"00\",\"price\":\"22.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.85359,
+   "items.0.count": 0.85359,
+   "items.0.price": 0.85359
+  },
+  "seconds": 1.0697408209999821
+ },
+ {
+  "id": "test-80",
+  "output": "{\"items\":[],\"subtotal\":\"25.000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.77856,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0
+  },
+  "seconds": 0.9509023089999573
+ },
+ {
+  "id": "test-81",
+  "output": "{\"items\":[{\"name\":\"3002-Kyoto Choco Mochi\",\"count\":null,\"price\":\"28.000\"},{\"name\":\"1001-Choco Bun\",\"count\":\"00\",\"price\":\"22.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"50.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99982,
+   "items.0.name": 0.99965,
+   "items.0.count": 0.99965,
+   "items.0.price": 0.99965,
+   "items.1.name": 0.78619,
+   "items.1.count": 0.78619,
+   "items.1.price": 0.78619
+  },
+  "seconds": 2.40824490600005
+ },
+ {
+  "id": "test-82",
+  "output": "{\"items\":[{\"name\":\"Chocolate Log Cake\",\"count\":\"1\",\"price\":\"115,000\"},{\"name\":\"Snowman Cake Chocolate\",\"count\":\"1\",\"price\":\"60,000\"}],\"subtotal\":\"385,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"385,000\"}",
+  "conf": {
+   "subtotal": 0.96443,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99872,
+   "items.0.name": 0.97429,
+   "items.0.count": 0.97429,
+   "items.0.price": 0.97429,
+   "items.1.name": 0.97105,
+   "items.1.count": 0.97105,
+   "items.1.price": 0.97105
+  },
+  "seconds": 1.55888797099999
+ },
+ {
+  "id": "test-83",
+  "output": "{\"items\":[{\"name\":\"COOKIES AND CREAM\",\"count\":\"1\",\"price\":\"20.909\"}],\"subtotal\":\"20.909\",\"tax\":\"2.091\",\"service\":null,\"discount\":null,\"total\":\"23.000\"}",
+  "conf": {
+   "subtotal": 0.99243,
+   "tax": 0.97848,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99592,
+   "items.0.name": 0.92418,
+   "items.0.count": 0.92418,
+   "items.0.price": 0.92418
+  },
+  "seconds": 1.2736317520000284
+ },
+ {
+  "id": "test-84",
+  "output": "{\"items\":[{\"name\":\"Kroket\",\"count\":\"1\",\"price\":\"12.000\"},{\"name\":\"Arem Arem\",\"count\":\"2\",\"price\":\"24.000\"}],\"subtotal\":\"Rp 36.000\",\"tax\":\"Rp 3.600\",\"service\":null,\"discount\":null,\"total\":\"Rp 39.600\"}",
+  "conf": {
+   "subtotal": 0.99315,
+   "tax": 0.95784,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9993,
+   "items.0.name": 0.93205,
+   "items.0.count": 0.93205,
+   "items.0.price": 0.93205,
+   "items.1.name": 0.97261,
+   "items.1.count": 0.97261,
+   "items.1.price": 0.97261
+  },
+  "seconds": 1.3407824309999796
+ },
+ {
+  "id": "test-85",
+  "output": "{\"items\":[{\"name\":\"Nasi Tambah\",\"count\":\"1\",\"price\":\"30.000\"},{\"name\":\"Ayam Pop\",\"count\":\"2\",\"price\":\"7.000\"},{\"name\":\"Samabal SP\",\"count\":\"1\",\"price\":\"40.000\"},{\"name\":\"Sambal Gabus Asin Cb\",\"count\":\"1\",\"price\":\"11.000\"},{\"name\":\"Kerupuk Kuah\",\"count\":null,\"price\":\"18.000\"},{\"name\":\"Ikan Bawal Besa 28\",\"count\":\"1\",\"price\":\"15.000\"},{\"name\":\"Telur Dadar\",\"count\":null,\"price\":\"10.000\"},{\"name\":\"Teh Es\",\"count\":\"1\",\"price\":\"7.000\"},{\"name\":\"Teh Manis\",\"count\":\"1\",\"price\":\"9.000\"},{\"name\":\"Es Batu\",\"count\":null,\"price\":\"4.000\"}],\"subtotal\":\"179.500\",\"tax\":\"17.950\",\"service\":null,\"discount\":null,\"total\":\"197.450\"}",
+  "conf": {
+   "subtotal": 0.98558,
+   "tax": 0.8823,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9997,
+   "items.0.name": 0.99866,
+   "items.0.count": 0.99866,
+   "items.0.price": 0.99866,
+   "items.1.name": 0.9416,
+   "items.1.count": 0.9416,
+   "items.1.price": 0.9416,
+   "items.2.name": 0.99542,
+   "items.2.count": 0.99542,
+   "items.2.price": 0.99542,
+   "items.3.name": 0.9974,
+   "items.3.count": 0.9974,
+   "items.3.price": 0.9974,
+   "items.4.name": 0.96783,
+   "items.4.count": 0.96783,
+   "items.4.price": 0.96783,
+   "items.5.name": 0.96043,
+   "items.5.count": 0.96043,
+   "items.5.price": 0.96043,
+   "items.6.name": 0.99091,
+   "items.6.count": 0.99091,
+   "items.6.price": 0.99091,
+   "items.7.name": 0.9953,
+   "items.7.count": 0.9953,
+   "items.7.price": 0.9953,
+   "items.8.name": 0.99594,
+   "items.8.count": 0.99594,
+   "items.8.price": 0.99594,
+   "items.9.name": 0.95035,
+   "items.9.count": 0.95035,
+   "items.9.price": 0.95035
+  },
+  "seconds": 3.6916029830000525
+ },
+ {
+  "id": "test-86",
+  "output": "{\"items\":[{\"name\":\"Choezemania\",\"count\":\"1\",\"price\":\"9,500\"},{\"name\":\"Mamamia\",\"count\":\"1\",\"price\":\"12,500\"}],\"subtotal\":\"22,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.91936,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.95094,
+   "items.0.count": 0.95094,
+   "items.0.price": 0.95094,
+   "items.1.name": 0.99961,
+   "items.1.count": 0.99961,
+   "items.1.price": 0.99961
+  },
+  "seconds": 1.0517623199999662
+ },
+ {
+  "id": "test-87",
+  "output": "{\"items\":[],\"subtotal\":null,\"tax\":\"590\",\"service\":null,\"discount\":null,\"total\":\"40,150\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 0.58141,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99349
+  },
+  "seconds": 1.5733746679999285
+ },
+ {
+  "id": "test-88",
+  "output": "{\"items\":[{\"name\":\"STIX ECLAIRS\",\"count\":\"1\",\"price\":\"19,000\"},{\"name\":\"ALMOND CREAMCHEESE\",\"count\":\"1\",\"price\":\"28,000\"}],\"subtotal\":\"47,000\",\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"47,000\"}",
+  "conf": {
+   "subtotal": 0.99414,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.9995,
+   "items.0.name": 0.9632,
+   "items.0.count": 0.9632,
+   "items.0.price": 0.9632,
+   "items.1.name": 0.96056,
+   "items.1.count": 0.96056,
+   "items.1.price": 0.96056
+  },
+  "seconds": 1.3893866370000296
+ },
+ {
+  "id": "test-89",
+  "output": "{\"items\":[{\"name\":\"XXL Crispy Chicken\",\"count\":null,\"price\":\"40.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.98149,
+   "items.0.count": 0.98149,
+   "items.0.price": 0.98149
+  },
+  "seconds": 1.200428417000012
+ },
+ {
+  "id": "test-90",
+  "output": "{\"items\":[{\"name\":\"CIRENG PANDAWA\",\"count\":\"1\",\"price\":\"26,818\"}],\"subtotal\":\"26,818\",\"tax\":\"2,681\",\"service\":null,\"discount\":null,\"total\":\"29,500\"}",
+  "conf": {
+   "subtotal": 0.99995,
+   "tax": 0.9983,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99998,
+   "items.0.name": 0.98198,
+   "items.0.count": 0.98198,
+   "items.0.price": 0.98198
+  },
+  "seconds": 1.8333085659999142
+ },
+ {
+  "id": "test-91",
+  "output": "{\"items\":[{\"name\":\"BAKSO BNGKS\",\"count\":\"1\",\"price\":\"-15.000\"},{\"name\":\"GORENGAN\",\"count\":\"6\",\"price\":\"-6,000\"},{\"name\":\"TL\",\"count\":null,\"price\":\"21,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.94414,
+   "items.0.count": 0.94414,
+   "items.0.price": 0.94414,
+   "items.1.name": 0.94769,
+   "items.1.count": 0.94769,
+   "items.1.price": 0.94769,
+   "items.2.name": 0.93322,
+   "items.2.count": 0.93322,
+   "items.2.price": 0.93322
+  },
+  "seconds": 0.9416848769999433
+ },
+ {
+  "id": "test-92",
+  "output": "{\"items\":[{\"name\":\"901016 -TICKET CP\",\"count\":null,\"price\":\"240.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"240.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.98231,
+   "items.0.name": 0.94181,
+   "items.0.count": 0.94181,
+   "items.0.price": 0.94181
+  },
+  "seconds": 1.047456851999982
+ },
+ {
+  "id": "test-93",
+  "output": "{\"items\":[{\"name\":\"THAI ICED TEA (L)\",\"count\":\"1\",\"price\":\"16,363\"}],\"subtotal\":\"16,363\",\"tax\":\"1,636\",\"service\":null,\"discount\":null,\"total\":\"66641\"}",
+  "conf": {
+   "subtotal": 0.99974,
+   "tax": 0.99695,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.80437,
+   "items.0.name": 0.73204,
+   "items.0.count": 0.73204,
+   "items.0.price": 0.73204
+  },
+  "seconds": 1.2721305169999368
+ },
+ {
+  "id": "test-94",
+  "output": "{\"items\":[{\"name\":\"TEA\",\"count\":\"1\",\"price\":\"11,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"140,063\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.89976,
+   "items.0.name": 0.97986,
+   "items.0.count": 0.97986,
+   "items.0.price": 0.97986
+  },
+  "seconds": 2.279156252000007
+ },
+ {
+  "id": "test-95",
+  "output": "{\"items\":[{\"name\":\"BASO TAHU 1\",\"count\":null,\"price\":\"43,181\"},{\"name\":\"ES JERUK\",\"count\":null,\"price\":\"56.181\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.96103,
+   "items.0.count": 0.96103,
+   "items.0.price": 0.96103,
+   "items.1.name": 0.98948,
+   "items.1.count": 0.98948,
+   "items.1.price": 0.98948
+  },
+  "seconds": 1.3187026439999272
+ },
+ {
+  "id": "test-96",
+  "output": "{\"items\":[{\"name\":\"- Tidak Pedas\",\"count\":null,\"price\":\"41,000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.95771,
+   "items.0.count": 0.95771,
+   "items.0.price": 0.95771
+  },
+  "seconds": 1.2007755439999528
+ },
+ {
+  "id": "test-97",
+  "output": "{\"items\":[{\"name\":\"BUBUR GO\",\"count\":null,\"price\":\"40.000\"},{\"name\":\"PUYUH GO\",\"count\":null,\"price\":\"6.000\"},{\"name\":\"SATECATICGO\",\"count\":null,\"price\":\"9.000\"}],\"subtotal\":null,\"tax\":null,\"service\":null,\"discount\":null,\"total\":\"55.000\"}",
+  "conf": {
+   "subtotal": 1.0,
+   "tax": 1.0,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99986,
+   "items.0.name": 0.99526,
+   "items.0.count": 0.99526,
+   "items.0.price": 0.99526,
+   "items.1.name": 0.99566,
+   "items.1.count": 0.99566,
+   "items.1.price": 0.99566,
+   "items.2.name": 0.9168,
+   "items.2.count": 0.9168,
+   "items.2.price": 0.9168
+  },
+  "seconds": 0.9543654270000843
+ },
+ {
+  "id": "test-98",
+  "output": "{\"items\":[{\"name\":\"Presentat\",\"count\":null,\"price\":\"79,000\"},{\"name\":\"Taste/Ra: BLACK PEPPER MEATBALL PAS\",\"count\":null,\"price\":\"77,000\"},{\"name\":\"TRUFFLE CREAM\",\"count\":null,\"price\":\"59,000\"}],\"subtotal\":\"12,900\",\"tax\":null,\"service\":\"215,000\",\"discount\":null,\"total\":null}",
+  "conf": {
+   "subtotal": 0.99901,
+   "tax": 1.0,
+   "service": 0.98044,
+   "discount": 1.0,
+   "total": 1.0,
+   "items.0.name": 0.96491,
+   "items.0.count": 0.96491,
+   "items.0.price": 0.96491,
+   "items.1.name": 0.94006,
+   "items.1.count": 0.94006,
+   "items.1.price": 0.94006,
+   "items.2.name": 0.9996,
+   "items.2.count": 0.9996,
+   "items.2.price": 0.9996
+  },
+  "seconds": 5.213687266999955
+ },
+ {
+  "id": "test-99",
+  "output": "{\"items\":[{\"name\":\"FL-Xmas 30 Off\",\"count\":\"1\",\"price\":\"68,180\"}],\"subtotal\":\"68,180\",\"tax\":\"6,818\",\"service\":null,\"discount\":null,\"total\":\"75,000\"}",
+  "conf": {
+   "subtotal": 0.99944,
+   "tax": 0.99702,
+   "service": 1.0,
+   "discount": 1.0,
+   "total": 0.99995,
+   "items.0.name": 0.9414,
+   "items.0.count": 0.9414,
+   "items.0.price": 0.9414
+  },
+  "seconds": 1.873958818999995
+ }
+]

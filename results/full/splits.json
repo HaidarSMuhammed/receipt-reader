@@ -1,0 +1,441 @@
+{
+ "near_bits": 10,
+ "overlap_with_train": {
+  "validation": {
+   "same_image": [],
+   "similar_image": [
+    "validation-6",
+    "validation-28",
+    "validation-30",
+    "validation-35",
+    "validation-36",
+    "validation-45",
+    "validation-53",
+    "validation-65",
+    "validation-67",
+    "validation-89",
+    "validation-96",
+    "validation-97",
+    "validation-98"
+   ],
+   "same_labels": [
+    "validation-4",
+    "validation-6",
+    "validation-12",
+    "validation-16",
+    "validation-27",
+    "validation-28",
+    "validation-31",
+    "validation-32",
+    "validation-35",
+    "validation-36",
+    "validation-38",
+    "validation-44",
+    "validation-45",
+    "validation-47",
+    "validation-51",
+    "validation-53",
+    "validation-58",
+    "validation-65",
+    "validation-67",
+    "validation-73",
+    "validation-85",
+    "validation-97",
+    "validation-98"
+   ],
+   "item_names": 270,
+   "item_names_in_train": 0.5185185185185185,
+   "all_names_in_train": [
+    "validation-0",
+    "validation-4",
+    "validation-6",
+    "validation-9",
+    "validation-12",
+    "validation-14",
+    "validation-15",
+    "validation-16",
+    "validation-23",
+    "validation-27",
+    "validation-28",
+    "validation-29",
+    "validation-31",
+    "validation-32",
+    "validation-35",
+    "validation-36",
+    "validation-38",
+    "validation-42",
+    "validation-44",
+    "validation-45",
+    "validation-47",
+    "validation-49",
+    "validation-50",
+    "validation-51",
+    "validation-53",
+    "validation-54",
+    "validation-58",
+    "validation-63",
+    "validation-64",
+    "validation-65",
+    "validation-66",
+    "validation-67",
+    "validation-68",
+    "validation-72",
+    "validation-73",
+    "validation-74",
+    "validation-77",
+    "validation-80",
+    "validation-85",
+    "validation-86",
+    "validation-94",
+    "validation-96",
+    "validation-97",
+    "validation-98"
+   ]
+  },
+  "test": {
+   "same_image": [],
+   "similar_image": [
+    "test-25",
+    "test-28",
+    "test-29",
+    "test-31",
+    "test-33",
+    "test-44",
+    "test-50",
+    "test-67",
+    "test-69",
+    "test-75",
+    "test-79",
+    "test-80",
+    "test-86",
+    "test-95"
+   ],
+   "same_labels": [
+    "test-10",
+    "test-25",
+    "test-28",
+    "test-29",
+    "test-31",
+    "test-36",
+    "test-43",
+    "test-44",
+    "test-67",
+    "test-68",
+    "test-69",
+    "test-73",
+    "test-75",
+    "test-77",
+    "test-78",
+    "test-79",
+    "test-80",
+    "test-86",
+    "test-90",
+    "test-93",
+    "test-95",
+    "test-96"
+   ],
+   "item_names": 287,
+   "item_names_in_train": 0.5296167247386759,
+   "all_names_in_train": [
+    "test-0",
+    "test-5",
+    "test-8",
+    "test-10",
+    "test-13",
+    "test-15",
+    "test-22",
+    "test-23",
+    "test-24",
+    "test-25",
+    "test-27",
+    "test-28",
+    "test-29",
+    "test-31",
+    "test-32",
+    "test-36",
+    "test-37",
+    "test-43",
+    "test-44",
+    "test-52",
+    "test-56",
+    "test-67",
+    "test-68",
+    "test-69",
+    "test-70",
+    "test-73",
+    "test-75",
+    "test-76",
+    "test-77",
+    "test-78",
+    "test-79",
+    "test-80",
+    "test-81",
+    "test-83",
+    "test-84",
+    "test-86",
+    "test-88",
+    "test-89",
+    "test-90",
+    "test-92",
+    "test-93",
+    "test-95",
+    "test-96"
+   ]
+  }
+ },
+ "validation": {
+  "classical": {
+   "receipts": 100,
+   "exact_match": 0.13,
+   "micro_f1": 0.7175480769230769,
+   "exact_match_ci95": [
+    0.07,
+    0.2
+   ],
+   "micro_f1_ci95": [
+    0.6666573033707864,
+    0.7654473357905738
+   ]
+  },
+  "zeroshot": {
+   "receipts": 100,
+   "exact_match": 0.11,
+   "micro_f1": 0.5835760046592895,
+   "exact_match_ci95": [
+    0.05,
+    0.17
+   ],
+   "micro_f1_ci95": [
+    0.5133984563901874,
+    0.6507063813486235
+   ]
+  },
+  "finetuned": {
+   "receipts": 100,
+   "exact_match": 0.81,
+   "micro_f1": 0.9600818833162743,
+   "exact_match_ci95": [
+    0.73,
+    0.88
+   ],
+   "micro_f1_ci95": [
+    0.9384685840228348,
+    0.9789420971535155
+   ]
+  }
+ },
+ "test": {
+  "classical": {
+   "all": {
+    "receipts": 100,
+    "exact_match": 0.14,
+    "micro_f1": 0.6906141367323291,
+    "exact_match_ci95": [
+     0.08,
+     0.21
+    ],
+    "micro_f1_ci95": [
+     0.6344255247920995,
+     0.7426880826132702
+    ]
+   },
+   "without_same_image_or_labels": {
+    "receipts": 78,
+    "exact_match": 0.11538461538461539,
+    "micro_f1": 0.6738505747126436,
+    "exact_match_ci95": [
+     0.05128205128205128,
+     0.19230769230769232
+    ],
+    "micro_f1_ci95": [
+     0.6121448331407361,
+     0.7293972877109812
+    ]
+   },
+   "without_any_similar": {
+    "receipts": 76,
+    "exact_match": 0.11842105263157894,
+    "micro_f1": 0.6745387453874538,
+    "exact_match_ci95": [
+     0.05263157894736842,
+     0.19736842105263158
+    ],
+    "micro_f1_ci95": [
+     0.6129265464534086,
+     0.7313965493322033
+    ]
+   },
+   "all_names_in_train": {
+    "receipts": 43,
+    "exact_match": 0.20930232558139536,
+    "micro_f1": 0.7534456355283308,
+    "exact_match_ci95": [
+     0.09302325581395349,
+     0.32558139534883723
+    ],
+    "micro_f1_ci95": [
+     0.6767602495543672,
+     0.8211735781485376
+    ]
+   },
+   "some_name_new": {
+    "receipts": 57,
+    "exact_match": 0.08771929824561403,
+    "micro_f1": 0.65237651444548,
+    "exact_match_ci95": [
+     0.017543859649122806,
+     0.15789473684210525
+    ],
+    "micro_f1_ci95": [
+     0.5766279662588061,
+     0.7198405755496158
+    ]
+   }
+  },
+  "zeroshot": {
+   "all": {
+    "receipts": 100,
+    "exact_match": 0.1,
+    "micro_f1": 0.5374233128834356,
+    "exact_match_ci95": [
+     0.05,
+     0.16
+    ],
+    "micro_f1_ci95": [
+     0.4493355003350299,
+     0.6187421774711168
+    ]
+   },
+   "without_same_image_or_labels": {
+    "receipts": 78,
+    "exact_match": 0.07692307692307693,
+    "micro_f1": 0.5128604832424006,
+    "exact_match_ci95": [
+     0.02564102564102564,
+     0.14102564102564102
+    ],
+    "micro_f1_ci95": [
+     0.4163621724809306,
+     0.6050175548589342
+    ]
+   },
+   "without_any_similar": {
+    "receipts": 76,
+    "exact_match": 0.07894736842105263,
+    "micro_f1": 0.5151033386327504,
+    "exact_match_ci95": [
+     0.02631578947368421,
+     0.14473684210526316
+    ],
+    "micro_f1_ci95": [
+     0.41528135866448285,
+     0.6109939756373146
+    ]
+   },
+   "all_names_in_train": {
+    "receipts": 43,
+    "exact_match": 0.13953488372093023,
+    "micro_f1": 0.5921259842519685,
+    "exact_match_ci95": [
+     0.046511627906976744,
+     0.2558139534883721
+    ],
+    "micro_f1_ci95": [
+     0.45860894391677975,
+     0.7120850837043075
+    ]
+   },
+   "some_name_new": {
+    "receipts": 57,
+    "exact_match": 0.07017543859649122,
+    "micro_f1": 0.5025125628140703,
+    "exact_match_ci95": [
+     0.017543859649122806,
+     0.14035087719298245
+    ],
+    "micro_f1_ci95": [
+     0.3898079958785493,
+     0.6076729479747778
+    ]
+   }
+  },
+  "finetuned": {
+   "all": {
+    "receipts": 100,
+    "exact_match": 0.68,
+    "micro_f1": 0.9558312655086849,
+    "exact_match_ci95": [
+     0.59,
+     0.77
+    ],
+    "micro_f1_ci95": [
+     0.9401867427259638,
+     0.9698355191998541
+    ]
+   },
+   "without_same_image_or_labels": {
+    "receipts": 78,
+    "exact_match": 0.6025641025641025,
+    "micro_f1": 0.9465273509526736,
+    "exact_match_ci95": [
+     0.5,
+     0.7051282051282052
+    ],
+    "micro_f1_ci95": [
+     0.9271806693201551,
+     0.963007236008962
+    ]
+   },
+   "without_any_similar": {
+    "receipts": 76,
+    "exact_match": 0.618421052631579,
+    "micro_f1": 0.9477658904971681,
+    "exact_match_ci95": [
+     0.5131578947368421,
+     0.7236842105263158
+    ],
+    "micro_f1_ci95": [
+     0.9284860994651196,
+     0.9651744689521675
+    ]
+   },
+   "all_names_in_train": {
+    "receipts": 43,
+    "exact_match": 0.9069767441860465,
+    "micro_f1": 0.9838709677419355,
+    "exact_match_ci95": [
+     0.813953488372093,
+     0.9767441860465116
+    ],
+    "micro_f1_ci95": [
+     0.9657532354499356,
+     0.998527354081648
+    ]
+   },
+   "some_name_new": {
+    "receipts": 57,
+    "exact_match": 0.5087719298245614,
+    "micro_f1": 0.939417781274587,
+    "exact_match_ci95": [
+     0.38596491228070173,
+     0.631578947368421
+    ],
+    "micro_f1_ci95": [
+     0.914965737027949,
+     0.9594919074872754
+    ]
+   }
+  }
+ },
+ "example_rule": "first two exact and first two wrong fine-tuned test receipts, in dataset order",
+ "examples": {
+  "exact": [
+   "test-0",
+   "test-1"
+  ],
+  "wrong": [
+   "test-2",
+   "test-6"
+  ]
+ }
+}
